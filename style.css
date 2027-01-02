@@ -22,7 +22,7 @@ section {
     scroll-margin-top: 60px;
 }  
 #Home{
-     background-image: url(Background\ page.jpg); 
+     background-image: url("assets/backgrounds/Background page.jpg"); 
      background-size:cover;
 }
 .container{
